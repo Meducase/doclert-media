@@ -1035,6 +1035,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3f5ui7scl2x",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3f5ujh7f22q"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "topic": "mental health",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n3honv4jgl2i",
+   "papers": [
+    {
+     "title": "Predicting Treatment Resistance in First-Episode Psychosis Using Routinely Collected Clinical Data.",
+     "journal": "JAMA Psychiatry",
+     "date": "25 Nov 2026",
+     "link": "https://doi.org/10.1001/jamapsychiatry.2026.3943"
+    },
+    {
+     "title": "Mindfulness-Oriented Recovery Enhancement and Emergency Department Visits in Opioid Use: Secondary Analysis of a Randomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "date": "2 Nov 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.44883"
+    },
+    {
+     "title": "Interventions for managing ADHD symptoms in women with ADHD.",
+     "journal": "Cochrane Database Syst Rev",
+     "date": "27 Nov 2026",
+     "link": "https://doi.org/10.1002/14651858.CD016412"
+    }
+   ],
+   "pmids": [
+    "43084308",
+    "43071380",
+    "43102100"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3honv4jgl2i",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3honwmzbu2h",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3honxvwgs2c",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3honz5pdl2z"
+   ]
   }
  ]
 }
