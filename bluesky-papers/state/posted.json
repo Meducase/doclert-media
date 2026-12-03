@@ -1071,6 +1071,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3honxvwgs2c",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3honz5pdl2z"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "diabetes and endocrinology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n3qsvcqtwh2h",
+   "papers": [
+    {
+     "title": "Whey Protein Ingestion Attenuates the Risk of Hypoglycemia During Moderate-Intensity Exercise in Adults With Type 1 Diabetes.",
+     "journal": "Diabetes Care",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.2337/dc26-2006"
+    },
+    {
+     "title": "Point-of-care ketone patterns and monitoring practices in youth with type 1 diabetes using dapagliflozin as adjunct-to-insulin therapy as part of the ATTEMPT study.",
+     "journal": "Diabetologia",
+     "date": "25 Nov 2026",
+     "link": "https://doi.org/10.1007/s00125-026-06930-z"
+    },
+    {
+     "title": "Continuous Glucose Monitoring Versus Blood Glucose Monitoring in Primary Care Management of Insulin-Requiring Type 2 Diabetes : A Cluster Randomized Trial.",
+     "journal": "Ann Intern Med",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.7326/ANNALS-26-00150"
+    }
+   ],
+   "pmids": [
+    "43118235",
+    "43086392",
+    "43112592"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3qsvcqtwh2h",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3qsve23js2j",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3qsvfd24b2n",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3qsvglova2f"
+   ]
   }
  ]
 }
