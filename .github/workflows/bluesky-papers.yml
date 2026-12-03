@@ -4,11 +4,12 @@ name: bluesky-papers
 # A push to a branch only previews and checks the login; posting needs config.json "mode": "live" on main.
 # The app password is the secret BLUESKY_APP_PASSWORD of the environment "production-media".
 on:
-  # Scheduled runs on this repository start hours late (about 4.5 h on 30 and 31 Oct; none at 13:00 on 29 and 30 Oct),
-  # so tries every 30 minutes from 08:07 UTC; a scheduled run posts only inside config.json "post_window_utc"
-  # (13:00-20:00 UTC) and once a day ("already posted today"), every other try does nothing.
+  # GitHub starts this repository's scheduled runs hours late and only about once a day, at a different hour each day
+  # (14:58 to 21:18 UTC in November, 05:42 on 2 Dec, none on 1 Dec), so there are tries every two hours round the
+  # clock. Whichever starts first posts the day's thread ("post_window_utc" is the whole day); the others find
+  # "already posted today" and do nothing.
   schedule:
-    - cron: "7,37 8-14 * * *"
+    - cron: "17 */2 * * *"
   workflow_dispatch:
     inputs:
       setup_profile:

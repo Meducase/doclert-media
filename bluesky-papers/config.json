@@ -8,7 +8,7 @@
   "papers_per_post": 3,
   "days_back": 7,
   "repeat_block_days": 60,
-  "post_window_utc": ["13:00", "20:00"],
+  "post_window_utc": ["00:00", "24:00"],
   "ranking": {
     "enabled": true,
     "api": "https://doclert.com/api/stats.php"
