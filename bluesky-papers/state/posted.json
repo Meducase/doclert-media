@@ -1107,6 +1107,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3qsvfd24b2n",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3qsvglova2f"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "topic": "neurology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n3uaz34hd32x",
+   "papers": [
+    {
+     "title": "Comparative Infection Risk of Disease-Modifying Therapies in Multiple Sclerosis.",
+     "journal": "JAMA Neurol",
+     "date": "30 Nov 2026",
+     "link": "https://doi.org/10.1001/jamaneurol.2026.4535"
+    },
+    {
+     "title": "Diagnostic Accuracy of Clinical Phenotypes for Specific Neuropathologic Diagnosis in Patients With Atypical Parkinsonian Syndromes.",
+     "journal": "Neurology",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1212/WNL.0000000000218781"
+    },
+    {
+     "title": "Alzheimer Disease Treatment Perspectives Among Patients and Caregivers.",
+     "journal": "JAMA Netw Open",
+     "date": "2 Nov 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.46358"
+    }
+   ],
+   "pmids": [
+    "43111802",
+    "43118379",
+    "43111827"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3uaz34hd32x",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3uaz4tov52f",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3uaz63m2s23",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3uaz7dlh62j"
+   ]
   }
  ]
 }
