@@ -1143,6 +1143,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3uaz63m2s23",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3uaz7dlh62j"
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "topic": "paediatrics",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n3ws555s2e2v",
+   "papers": [
+    {
+     "title": "Early vs Late Time-Restricted Eating in Youths With Obesity: A Randomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.46827"
+    },
+    {
+     "title": "Large Language Models in Developmental-Behavioral Pediatrics: Failure Modes and a Framework.",
+     "journal": "Pediatrics",
+     "date": "4 Dec 2026",
+     "link": "https://doi.org/10.1542/peds.2026-078032"
+    },
+    {
+     "title": "State-Level Psychotropic Medication Use and Polypharmacy Among Youths With Public Insurance.",
+     "journal": "JAMA",
+     "date": "2 Dec 2026",
+     "link": "https://doi.org/10.1001/jama.2026.23295"
+    }
+   ],
+   "pmids": [
+    "43131048",
+    "43132106",
+    "43123577"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3ws555s2e2v",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3ws56aq4m23",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3ws57e7yx2j",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3ws5ahavl2x"
+   ]
   }
  ]
 }
