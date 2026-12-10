@@ -22,7 +22,7 @@ instead.) A branch push runs `--check-ranking` and a preview with the Ranking (p
 Modes (`config.json` "mode"):
 - `preview`: renders and prints, posts nothing. A push to any branch other than `main` previews seven days in
   the Actions run summary.
-- `live`: the scheduled run (tries every 30 minutes from 08:07 UTC because GitHub starts them hours late; posts only inside "post_window_utc", 13:00-20:00 UTC, and once a day; title words match at the start of a word) posts as "handle", from "start" on, with the secret `BLUESKY_APP_PASSWORD`
+- `live`: the scheduled run (tries every two hours round the clock, because GitHub starts them hours late and about once a day; the first one that starts posts, once a day; "post_window_utc" is the whole day and can narrow it; title words match at the start of a word) posts as "handle", from "start" on, with the secret `BLUESKY_APP_PASSWORD`
   of the environment `production-media` (a Bluesky app password, never the account password). It records what it posted in
   `state/posted.json`.
 
