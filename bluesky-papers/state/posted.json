@@ -1215,6 +1215,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3zcckgutv2g",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n3zcclonig2q"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "diabetes and endocrinology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n4cfzcuzv72z",
+   "papers": [
+    {
+     "title": "(Ultra-)long-acting insulin analogues for people with type 1 diabetes mellitus: a network meta-analysis.",
+     "journal": "Cochrane Database Syst Rev",
+     "date": "7 Dec 2026",
+     "link": "https://doi.org/10.1002/14651858.CD013498.pub3"
+    },
+    {
+     "title": "Comparisons of postprandial outcomes with empagliflozin and semaglutide adjunct to automated insulin delivery in type 1 diabetes: post hoc analysis of two randomised trials.",
+     "journal": "Diabetologia",
+     "date": "3 Dec 2026",
+     "link": "https://doi.org/10.1007/s00125-026-06940-x"
+    },
+    {
+     "title": "Phenotypic Diabetes Clusters and Durability of Glycemic Control With Glucose-Lowering Therapies in the GRADE Comparative Effectiveness Trial.",
+     "journal": "Diabetes Care",
+     "date": "9 Dec 2026",
+     "link": "https://doi.org/10.2337/dc26-1634"
+    }
+   ],
+   "pmids": [
+    "43146975",
+    "43130621",
+    "43159525"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4cfzcuzv72z",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4cfze55dz2g",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4cfzfejta2f",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4cfzgm54u2o"
+   ]
   }
  ]
 }
