@@ -1251,6 +1251,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4cfzfejta2f",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4cfzgm54u2o"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "neurology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n4ewmwmioa2g",
+   "papers": [
+    {
+     "title": "Relationship of Colchicine Treatment, C-Reactive Protein, and Recurrence After Stroke: A Secondary Analysis of the CONVINCE Randomized Trial.",
+     "journal": "Neurology",
+     "date": "4 Dec 2026",
+     "link": "https://doi.org/10.1212/WNL.0000000000218827"
+    },
+    {
+     "title": "OnabotulinumtoxinA Injections Targeting the Sphenopalatine Ganglion for Chronic Migraine: A Randomized Clinical Trial.",
+     "journal": "JAMA Neurol",
+     "date": "9 Dec 2026",
+     "link": "https://doi.org/10.1001/jamaneurol.2026.4622"
+    },
+    {
+     "title": "In vivo discordant change in microglial activation and mitochondrial activity in ageing and Alzheimer's disease.",
+     "journal": "Brain",
+     "date": "10 Dec 2026",
+     "link": "https://doi.org/10.1093/brain/awag432"
+    }
+   ],
+   "pmids": [
+    "43138537",
+    "43156265",
+    "43162427"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4ewmwmioa2g",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4ewmxukom2w",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4ewmz3x3m2d",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4ewn27utm2w"
+   ]
   }
  ]
 }
