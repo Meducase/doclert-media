@@ -1287,6 +1287,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4ewmz3x3m2d",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4ewn27utm2w"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "paediatrics",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n4gr3oyy3n26",
+   "papers": [
+    {
+     "title": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.",
+     "journal": "N Engl J Med",
+     "date": "9 Dec 2026",
+     "link": "https://doi.org/10.1056/NEJMoa2600885"
+    },
+    {
+     "title": "Towards early diagnosis of childhood suprasellar brain tumours through improved growth monitoring: a cohort study.",
+     "journal": "Arch Dis Child",
+     "date": "9 Dec 2026",
+     "link": "https://doi.org/10.1136/archdischild-2026-331384"
+    },
+    {
+     "title": "Adjunctive l-Arginine for Pediatric Sickle Cell Vaso-Occlusive Episodes: A Systematic Review and Meta-Analysis.",
+     "journal": "JAMA Pediatr",
+     "date": "7 Dec 2026",
+     "link": "https://doi.org/10.1001/jamapediatrics.2026.5712"
+    }
+   ],
+   "pmids": [
+    "43159668",
+    "43161055",
+    "43147586"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4gr3oyy3n26",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4gr3qbh6z2r",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4gr3rj3mf2o",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4gr3sqt2f26"
+   ]
   }
  ]
 }
