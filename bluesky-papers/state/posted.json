@@ -1323,6 +1323,34 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4gr3rj3mf2o",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4gr3sqt2f26"
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "topic": "mental health",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n4jvtecudt2g",
+   "papers": [
+    {
+     "title": "A Dose-Finding Randomized Controlled Trial of Pregnenolone in the Treatment of Alcohol Use Disorder.",
+     "journal": "Am J Psychiatry",
+     "date": "9 Dec 2026",
+     "link": "https://doi.org/10.1176/appi.ajp.20260018"
+    },
+    {
+     "title": "Psychiatric advance directives at the transition to adult mental health care.",
+     "journal": "Lancet Psychiatry",
+     "date": "7 Dec 2026",
+     "link": "https://doi.org/10.1016/S2215-0366(26)00306-8"
+    }
+   ],
+   "pmids": [
+    "43155464",
+    "43148588"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4jvtecudt2g",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4jvtfmu6i2d",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4jvtgswvv26"
+   ]
   }
  ]
 }
