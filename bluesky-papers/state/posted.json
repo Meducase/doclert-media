@@ -1351,6 +1351,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4jvtfmu6i2d",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4jvtgswvv26"
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "cardiology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n4n3uiv2bk26",
+   "papers": [
+    {
+     "title": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+     "journal": "Circulation",
+     "date": "10 Dec 2026",
+     "link": "https://doi.org/10.1161/CIR.0000000000001498"
+    },
+    {
+     "title": "Left atrial appendage closure and oral anticoagulation in atrial fibrillation.",
+     "journal": "Eur Heart J",
+     "date": "11 Dec 2026",
+     "link": "https://doi.org/10.1093/eurheartj/ehag925"
+    },
+    {
+     "title": "Hypertension Management Among People Living With HIV: A Stepped-Wedge Cluster Randomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.48310"
+    }
+   ],
+   "pmids": [
+    "43165698",
+    "43168240",
+    "43171095"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4n3uiv2bk26",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4n3ujzwxs2w",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4n3ules7e2a",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4n3umsrir2y"
+   ]
   }
  ]
 }
