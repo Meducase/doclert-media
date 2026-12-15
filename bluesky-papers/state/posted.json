@@ -1387,6 +1387,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4n3ules7e2a",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4n3umsrir2y"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "oncology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n4pdq7vf3e2u",
+   "papers": [
+    {
+     "title": "Circulating Tumor Cells as a Prognostic Biomarker in Newly Diagnosed Light-Chain Amyloidosis.",
+     "journal": "J Clin Oncol",
+     "date": "11 Dec 2026",
+     "link": "https://doi.org/10.1200/JCO-25-02931"
+    },
+    {
+     "title": "Quality Indicators and Core Performance Measures for Cancer Screening: A Critical Appraisal by the American College of Physicians.",
+     "journal": "Ann Intern Med",
+     "date": "15 Dec 2026",
+     "link": "https://doi.org/10.7326/ANNALS-26-02302"
+    },
+    {
+     "title": "Interventions to treat obesity or insulin resistance during progestin therapy for the primary management of atypical hyperplasia and endometrial cancer.",
+     "journal": "Cochrane Database Syst Rev",
+     "date": "8 Dec 2026",
+     "link": "https://doi.org/10.1002/14651858.CD016395"
+    }
+   ],
+   "pmids": [
+    "43171547",
+    "43186245",
+    "43152425"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4pdq7vf3e2u",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4pdqb2wwr2u",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4pdqcatym2x",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4pdqdg5722d"
+   ]
   }
  ]
 }
