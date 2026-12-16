@@ -1423,6 +1423,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4pdqcatym2x",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4pdqdg5722d"
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "infectious diseases",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n4rbr75j6b2d",
+   "papers": [
+    {
+     "title": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.",
+     "journal": "Lancet",
+     "date": "13 Dec 2026",
+     "link": "https://doi.org/10.1016/S0140-6736(26)02410-4"
+    },
+    {
+     "title": "Delineating Gaps in Hepatitis C Virus Screening and Treatment Among Commercially Insured Pregnant Individuals in the United States: Evaluation of Over 770 000 Pregnancies.",
+     "journal": "Clin Infect Dis",
+     "date": "14 Dec 2026",
+     "link": "https://doi.org/10.1093/cid/ciag678"
+    },
+    {
+     "title": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings.",
+     "journal": "Nat Med",
+     "date": "11 Dec 2026",
+     "link": "https://doi.org/10.1038/s41591-026-04766-z"
+    }
+   ],
+   "pmids": [
+    "43181264",
+    "43183236",
+    "43173276"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4rbr75j6b2d",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4rbra7ziu2w",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4rbrbcixo2b",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4rbrceutd2a"
+   ]
   }
  ]
 }
