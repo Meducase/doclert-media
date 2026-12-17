@@ -1459,6 +1459,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4rbrbcixo2b",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4rbrceutd2a"
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "diabetes and endocrinology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n4t6hlosac2d",
+   "papers": [
+    {
+     "title": "10. Cardiovascular Disease and Risk Management: Standards of Care in Diabetes-2027.",
+     "journal": "Diabetes Care",
+     "date": "14 Dec 2026",
+     "link": "https://doi.org/10.2337/dc27-S010"
+    },
+    {
+     "title": "A Diabetes Navigator and Use of Advanced Diabetes Technologies in Type 1 Diabetes: The IMPACT Randomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.48988"
+    },
+    {
+     "title": "Long non-coding RNAs as a novel source of beta cell autoantigens in type 1 diabetes.",
+     "journal": "Diabetologia",
+     "date": "10 Dec 2026",
+     "link": "https://doi.org/10.1007/s00125-026-06941-w"
+    }
+   ],
+   "pmids": [
+    "43183014",
+    "43185229",
+    "43164974"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4t6hlosac2d",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4t6hmrinl2c",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4t6hnunr72x",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4t6hp3mkb2t"
+   ]
   }
  ]
 }
