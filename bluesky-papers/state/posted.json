@@ -1495,6 +1495,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4t6hnunr72x",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4t6hp3mkb2t"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "neurology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n4wamx64ks27",
+   "papers": [
+    {
+     "title": "Endovascular Thrombectomy vs Standard Medical Management for Acute Posterior Cerebral Artery Occlusion Stroke: A Multicenter Registry.",
+     "journal": "Neurology",
+     "date": "15 Dec 2026",
+     "link": "https://doi.org/10.1212/WNL.0000000000218880"
+    },
+    {
+     "title": "Nicotinamide rescues lipid and glycosylation defects in DHDDS-related myoclonus epilepsy and ataxia.",
+     "journal": "Brain",
+     "date": "15 Dec 2026",
+     "link": "https://doi.org/10.1093/brain/awag358"
+    },
+    {
+     "title": "Cerebral Amyloid Angiopathy, Stroke, and Subsequent Risk of Incident Dementia.",
+     "journal": "Ann Neurol",
+     "date": "16 Dec 2026",
+     "link": "https://doi.org/10.1002/ana.78427"
+    }
+   ],
+   "pmids": [
+    "43191935",
+    "43191904",
+    "43196154"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4wamx64ks27",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4wamyomd227",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4wamzyk4k27",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4wan3ejrc2u"
+   ]
   }
  ]
 }
