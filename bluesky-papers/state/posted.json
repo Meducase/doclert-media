@@ -1531,6 +1531,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4wamzyk4k27",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4wan3ejrc2u"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "paediatrics",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n4yqjd76h22b",
+   "papers": [
+    {
+     "title": "Addressing Inequities in Pediatric Surgical Care and Outcomes for Indigenous Children, Adolescents and Families: Policy Statement.",
+     "journal": "Pediatrics",
+     "date": "14 Dec 2026",
+     "link": "https://doi.org/10.1542/peds.2026-079661"
+    },
+    {
+     "title": "Airway Endotypes and Treatment Responses in Pediatric Emergency Department Asthma Exacerbations.",
+     "journal": "JAMA Pediatr",
+     "date": "14 Dec 2026",
+     "link": "https://doi.org/10.1001/jamapediatrics.2026.6027"
+    },
+    {
+     "title": "Statistical issues with Santa's annual classification of children: simulation study.",
+     "journal": "BMJ",
+     "date": "16 Dec 2026",
+     "link": "https://doi.org/10.1136/bmj-2026-101438"
+    }
+   ],
+   "pmids": [
+    "43181380",
+    "43185202",
+    "43198992"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4yqjd76h22b",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4yqjeomcr27",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4yqjg7mm62q",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4yqjhghji26"
+   ]
   }
  ]
 }
