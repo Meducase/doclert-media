@@ -1567,6 +1567,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4yqjg7mm62q",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n4yqjhghji26"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "topic": "mental health",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n52su6zrnb2q",
+   "papers": [
+    {
+     "title": "CSF diagnostics in psychiatry: international consensus-based recommendations for clinical practice.",
+     "journal": "Lancet Psychiatry",
+     "date": "18 Dec 2026",
+     "link": "https://doi.org/10.1016/S2215-0366(26)00309-3"
+    },
+    {
+     "title": "Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.49482"
+    },
+    {
+     "title": "Inflammatory and Anhedonic Response to Immune Challenge in Major Depression: A Randomized Clinical Trial.",
+     "journal": "JAMA Psychiatry",
+     "date": "16 Dec 2026",
+     "link": "https://doi.org/10.1001/jamapsychiatry.2026.4247"
+    }
+   ],
+   "pmids": [
+    "43211647",
+    "43203478",
+    "43197459"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n52su6zrnb2q",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n52suaba6p2w",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n52subib3u26",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n52sucpj4323"
+   ]
   }
  ]
 }
