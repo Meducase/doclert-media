@@ -1603,6 +1603,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n52subib3u26",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n52sucpj4323"
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "cardiology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n55t2i2eq327",
+   "papers": [
+    {
+     "title": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology.",
+     "journal": "J Am Coll Cardiol",
+     "date": "17 Dec 2026",
+     "link": "https://doi.org/10.1016/j.jacc.2026.11.127"
+    },
+    {
+     "title": "What to Know About the New Cardiovascular Disease Prevention Guidelines.",
+     "journal": "JAMA",
+     "date": "16 Dec 2026",
+     "link": "https://doi.org/10.1001/jama.2026.28272"
+    },
+    {
+     "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+     "journal": "Circulation",
+     "date": "14 Dec 2026",
+     "link": "https://doi.org/10.1161/CIR.0000000000001499"
+    }
+   ],
+   "pmids": [
+    "43203162",
+    "43197655",
+    "43186068"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n55t2i2eq327",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n55t2jazre2x",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n55t2kh7h42x",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n55t2ljsyp2t"
+   ]
   }
  ]
 }
