@@ -1639,6 +1639,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n55t2kh7h42x",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n55t2ljsyp2t"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "oncology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n5ah5jytbt2d",
+   "papers": [
+    {
+     "title": "Clinical Outcomes and Adverse Effects of Modified FOLFIRINOX for Advanced Urachal Cancer: A Nonrandomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.49809"
+    },
+    {
+     "title": "Driver-Informed Circulating Tumor DNA and Molecular Residual Disease in Resectable Stage III NSCLC.",
+     "journal": "JAMA Oncol",
+     "date": "17 Dec 2026",
+     "link": "https://doi.org/10.1001/jamaoncol.2026.5393"
+    },
+    {
+     "title": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (\u22643 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial.",
+     "journal": "J Clin Oncol",
+     "date": "17 Dec 2026",
+     "link": "https://doi.org/10.1200/JCO-26-01003"
+    }
+   ],
+   "pmids": [
+    "43203474",
+    "43203449",
+    "43204798"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5ah5jytbt2d",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5ah5l7j3g2l",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5ah5mgvdd2d",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5ah5nnumm2b"
+   ]
   }
  ]
 }
