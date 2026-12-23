@@ -1675,6 +1675,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5ah5mgvdd2d",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5ah5nnumm2b"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "infectious diseases",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n5cit7fgkg26",
+   "papers": [
+    {
+     "title": "Hepatitis B Virus Reactivation After Switch to Tenofovir-Free Antiretroviral Therapy for HIV.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.49800"
+    },
+    {
+     "title": "Does Universal Chlorhexidine Bathing Plus Targeted Nasal Decolonization Reduce Multidrug-Resistant Organisms in General Medical and Surgical Units? Reanalysis of the ABATE Infection Trial With Improved Statistical Methods.",
+     "journal": "Clin Infect Dis",
+     "date": "17 Dec 2026",
+     "link": "https://doi.org/10.1093/cid/ciag743"
+    },
+    {
+     "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.",
+     "journal": "Lancet",
+     "date": "16 Dec 2026",
+     "link": "https://doi.org/10.1016/S0140-6736(26)02249-X"
+    }
+   ],
+   "pmids": [
+    "43210543",
+    "43203130",
+    "43198583"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5cit7fgkg26",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5citahwwj2g",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5citbkt5u2t",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5citcokph22"
+   ]
   }
  ]
 }
