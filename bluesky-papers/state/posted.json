@@ -1711,6 +1711,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5citbkt5u2t",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5citcokph22"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "diabetes and endocrinology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n5espdokzo2a",
+   "papers": [
+    {
+     "title": "Long-Term Outcomes of Metabolic Bariatric Surgery in Adults with Type 1 Diabetes: A Real-World Cohort Study.",
+     "journal": "J Clin Endocrinol Metab",
+     "date": "17 Dec 2026",
+     "link": "https://doi.org/10.1210/clinem/dgag499"
+    },
+    {
+     "title": "Automated Insulin Delivery Systems in Pregnant Women With Type 1 Diabetes: A Meta-Analysis.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.49524"
+    },
+    {
+     "title": "Heart failure with preserved ejection fraction in type 2 diabetes: management in the diabetes outpatient clinic.",
+     "journal": "Lancet Diabetes Endocrinol",
+     "date": "21 Dec 2026",
+     "link": "https://doi.org/10.1016/S2213-8587(26)00299-8"
+    }
+   ],
+   "pmids": [
+    "43207566",
+    "43197440",
+    "43223209"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5espdokzo2a",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5espethpt22",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5espgc3vx26",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5esphslrn2d"
+   ]
   }
  ]
 }
