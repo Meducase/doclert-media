@@ -1747,6 +1747,34 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5espgc3vx26",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5esphslrn2d"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "neurology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n5hvzukuhl2a",
+   "papers": [
+    {
+     "title": "Pre-diagnostic Epstein-Barr virus DNA detection and risk of multiple sclerosis.",
+     "journal": "Brain",
+     "date": "23 Dec 2026",
+     "link": "https://doi.org/10.1093/brain/awag452"
+    },
+    {
+     "title": "Associations of Interleukin-18 and Interleukin-6 With Epilepsy in the ARIC Study.",
+     "journal": "Neurology",
+     "date": "24 Dec 2026",
+     "link": "https://doi.org/10.1212/WNL.0000000000218921"
+    }
+   ],
+   "pmids": [
+    "43229480",
+    "43240051"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5hvzukuhl2a",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5hvzvsp3r2g",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5hvzx6ydk2r"
+   ]
   }
  ]
 }
