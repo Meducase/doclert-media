@@ -1775,6 +1775,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5hvzvsp3r2g",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5hvzx6ydk2r"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "paediatrics",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n5kg4frcic2g",
+   "papers": [
+    {
+     "title": "Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial.",
+     "journal": "JAMA Pediatr",
+     "date": "21 Dec 2026",
+     "link": "https://doi.org/10.1001/jamapediatrics.2026.5724"
+    },
+    {
+     "title": "Neonatal Metabolic Signatures of Small-for-Gestational-Age Birth and Preeclampsia.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.50031"
+    },
+    {
+     "title": "History of the skeletal survey in paediatrics.",
+     "journal": "Arch Dis Child",
+     "date": "21 Dec 2026",
+     "link": "https://doi.org/10.1136/archdischild-2026-331708"
+    }
+   ],
+   "pmids": [
+    "43222190",
+    "43222198",
+    "43223594"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5kg4frcic2g",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5kg4hi6hh2f",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5kg4it3ff2p",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5kg4k2sya2f"
+   ]
   }
  ]
 }
