@@ -1811,6 +1811,34 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5kg4it3ff2p",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5kg4k2sya2f"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "mental health",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n5mw4femxf2f",
+   "papers": [
+    {
+     "title": "Present-Centered Therapy vs Trauma-Focused Therapy for Co-Occurring PTSD and Substance Use Disorders: A Randomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.50183"
+    },
+    {
+     "title": "Access to Psychiatrists and Psychologists in Affordable Care Act Marketplace Plans.",
+     "journal": "JAMA Psychiatry",
+     "date": "23 Dec 2026",
+     "link": "https://doi.org/10.1001/jamapsychiatry.2026.4312"
+    }
+   ],
+   "pmids": [
+    "43226991",
+    "43231462"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5mw4femxf2f",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5mw4gutos2f",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5mw4i6igq2t"
+   ]
   }
  ]
 }
