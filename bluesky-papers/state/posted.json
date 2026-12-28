@@ -1839,6 +1839,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5mw4gutos2f",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5mw4i6igq2t"
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "cardiology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n5pixshzue2r",
+   "papers": [
+    {
+     "title": "RNA Modifications in Cardiovascular Disease: Molecular Insights and Clinical Potential.",
+     "journal": "Circulation",
+     "date": "21 Dec 2026",
+     "link": "https://doi.org/10.1161/CIRCULATIONAHA.125.074772"
+    },
+    {
+     "title": "Cardiovascular Risk Prediction in Patients With Breast Cancer: Performance of the PREVENT Equations.",
+     "journal": "Ann Intern Med",
+     "date": "22 Dec 2026",
+     "link": "https://doi.org/10.7326/ANNALS-26-00297"
+    },
+    {
+     "title": "Long-term leisure-time physical activity and incident cardiovascular disease: importance of guideline adherence.",
+     "journal": "Eur Heart J",
+     "date": "21 Dec 2026",
+     "link": "https://doi.org/10.1093/eurheartj/ehag1029"
+    }
+   ],
+   "pmids": [
+    "43222526",
+    "43222713",
+    "43219165"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5pixshzue2r",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5pixtt3xw26",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5pixv2egh2a",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5pixwavhd26"
+   ]
   }
  ]
 }
