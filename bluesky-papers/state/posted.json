@@ -1875,6 +1875,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5pixv2egh2a",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5pixwavhd26"
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "oncology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n5rntncspr2a",
+   "papers": [
+    {
+     "title": "Why the American Cancer Society Now Recommends Routine Prostate Cancer Screening.",
+     "journal": "JAMA",
+     "date": "23 Dec 2026",
+     "link": "https://doi.org/10.1001/jama.2026.26412"
+    },
+    {
+     "title": "Management of Patients with Metastatic Prostate Cancer. Report from the 2026 Advanced Prostate Cancer Consensus Conference (APCCC).",
+     "journal": "Ann Oncol",
+     "date": "22 Dec 2026",
+     "link": "https://doi.org/10.1016/j.annonc.2026.12.006"
+    },
+    {
+     "title": "Chemoradiotherapy With or Without Nimotuzumab for Locally Advanced Cervical Squamous Cell Carcinoma: A Phase 3 Randomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.50258"
+    }
+   ],
+   "pmids": [
+    "43231570",
+    "43228320",
+    "43231484"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5rntncspr2a",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5rntojquy2g",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5rntpqh5y2g",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5rntr6avj2f"
+   ]
   }
  ]
 }
