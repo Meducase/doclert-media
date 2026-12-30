@@ -1911,6 +1911,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5rntpqh5y2g",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5rntr6avj2f"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "infectious diseases",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n5u5fuv4gu26",
+   "papers": [
+    {
+     "title": "Household Infection Risk Associated With Asymptomatic Pulmonary Tuberculosis in Japan: A Cohort Study.",
+     "journal": "Clin Infect Dis",
+     "date": "22 Dec 2026",
+     "link": "https://doi.org/10.1093/cid/ciag749"
+    },
+    {
+     "title": "Bivalent RSV Prefusion F Protein-Based Vaccine in Adults With or Without Atherosclerotic Cardiovascular Disease: A Secondary Analysis of a Randomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.50568"
+    },
+    {
+     "title": "Maternal and neonatal orthoebolavirus infection during the 2026 Bundibugyo virus outbreak in the Democratic Republic of the Congo.",
+     "journal": "Lancet Infect Dis",
+     "date": "23 Dec 2026",
+     "link": "https://doi.org/10.1016/S1473-3099(26)00626-2"
+    }
+   ],
+   "pmids": [
+    "43226664",
+    "43231486",
+    "43233994"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5u5fuv4gu26",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5u5fw52il2f",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5u5fxhqnp2y",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5u5fypddy22"
+   ]
   }
  ]
 }
