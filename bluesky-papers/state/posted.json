@@ -1983,6 +1983,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5wid5hoje26",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5wid6n4ih2r"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "neurology",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n5zmb2qz6h2t",
+   "papers": [
+    {
+     "title": "Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology.",
+     "journal": "JAMA Neurol",
+     "date": "28 Dec 2026",
+     "link": "https://doi.org/10.1001/jamaneurol.2026.4884"
+    },
+    {
+     "title": "Revisiting IL2 for multiple sclerosis: from peripheral regulatory T cell expansion to CNS-targeted therapy.",
+     "journal": "Brain",
+     "date": "26 Dec 2026",
+     "link": "https://doi.org/10.1093/brain/awag461"
+    },
+    {
+     "title": "Age at Menopause and Apolipoprotein E \u03b54 in Alzheimer Disease.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.50783"
+    }
+   ],
+   "pmids": [
+    "43245225",
+    "43242290",
+    "43253168"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5zmb2qz6h2t",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5zmb43q3c2u",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5zmb5crpr22",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5zmb6nhcs2u"
+   ]
   }
  ]
 }
