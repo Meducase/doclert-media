@@ -2019,6 +2019,42 @@
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5zmb5crpr22",
     "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n5zmb6nhcs2u"
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "paediatrics",
+   "thread": "https://bsky.app/profile/doclert.bsky.social/post/3n642cg74ni2d",
+   "papers": [
+    {
+     "title": "Approach to the child with suspected encephalitis: a practical guide for the paediatrician.",
+     "journal": "Arch Dis Child",
+     "date": "28 Dec 2026",
+     "link": "https://doi.org/10.1136/archdischild-2026-330685"
+    },
+    {
+     "title": "Household Air Pollution and Childhood Asthma and Wheeze: A Systematic Review and Meta-Analysis.",
+     "journal": "JAMA Pediatr",
+     "date": "28 Dec 2026",
+     "link": "https://doi.org/10.1001/jamapediatrics.2026.6264"
+    },
+    {
+     "title": "Low- vs Standard-Dose Intravenous Ketorolac for Acute Pain in Children: A Randomized Clinical Trial.",
+     "journal": "JAMA Netw Open",
+     "date": "1 Dec 2026",
+     "link": "https://doi.org/10.1001/jamanetworkopen.2026.50730"
+    }
+   ],
+   "pmids": [
+    "43251221",
+    "43245239",
+    "43253169"
+   ],
+   "uris": [
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n642cg74ni2d",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n642chg6ad2f",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n642cimft72y",
+    "at://did:plc:tgfjpptwasw3mq244hncklxp/app.bsky.feed.post/3n642cjsxlh2r"
+   ]
   }
  ]
 }
